@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Ookini</title>
+</head>
+<!-- El "link" es para presentar el estilo del sitio web. <Rel> y °href° le dice que tipo de
+    recurso es-->
+<!-- control + <k> y mas <c> agrega rapidamente comentarios -->
+
+<body>
+    <!--nav es el menu de navegacion, donde se encuentran los enlaces a las diferentes
+secciones del sitio web-->
+    <!--header es la cabecera del sitio web, donde se encuentra el nombre del sitio
+y el menu de navegacion-->
+
+    <header>
+        <h1> Ookini</h1>
+        <h2>Cafe de especialidad</h2>
+        <nav>
+            <a href="#metodos">Metodos</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+    </header>
+
+    <!--main es el contenido principal del sitio web, donde se encuentra la informacion -->
+    <!--section es una seccion del contenido principal, donde se encuentra la informacion
+    cada section tiene su propio encabezado -->
+    <!-- El comando "a" siempre va dentro de una etiqueta <nav> dentro de <Body> -->
+
+    <main>
+        <section id="metodos">
+        </section>
+        <section id="contacto">
+        </section>
+    </main>
+    <p>Ookini significa "gracias" en japonés, y es el nombre perfecto para nuestro
+        sitio web dedicado al café de especialidad. En Ookini, nos apasiona el café
+        y queremos compartir esa pasión contigo. Nuestro objetivo es ofrecerte
+        una experiencia única y deliciosa, con una selección cuidadosamente curada
+        de cafés de alta calidad de todo el mundo. Ya sea que seas un amante del café
+        experimentado o simplemente estés buscando descubrir nuevos sabores,
+        en Ookini encontrarás algo para todos los gustos.
+        ¡Únete a nosotros en este viaje de sabor y descubre el maravilloso mundo del café
+        de especialidad!</p>
+
+    <h2>¿Metodos de preparacion?</h2>
+    <p>En Ookini, ofrecemos una variedad de métodos de preparación para satisfacer tus
+        preferencias y resaltar los sabores únicos de nuestros cafés de especialidad.
+        Algunos de los métodos que puedes encontrar incluyen:
+
+    <ul>
+        <li>
+            <h3 class="method-title">V60:</h3>
+            filtrado por goteo con molienda. El agua fluye lentamente
+            a través de la molienda, permitiendo un control preciso sobre la extracción. Es
+            el metodo mas vesatil de la barra y el mejor para resaltar los sabores delicados.
+            <span class="precio">$7</span>
+        </li>
+        <li>
+            <h3 class="method-title">Kyuoto drip:</h3>
+            extraccion en frio gota a gota durante ocho horas.
+            Molienda
+            media gruesa, agua temperatura ambiente, paciencia japonesa. El resultado es un café
+            refrescante y complejo.
+            <span class="precio">$9</span>
+        </li>
+        <li>
+            <h3 class="method-title">Siphon japones:</h3>
+            Metodo de vacio de molienda media fina. El agua sube por
+            presion, se mezcla con el cafe durante un minuto, y baja filtrada cuando se apaga la
+            llama. Tarda cuatro minutos en total.
+            <span class="precio">$8</span>
+        </li>
+        <li>
+            <h3 class="method-title">Prensa francesa:</h3>
+            Inmersión total de molienda gruesa durante cuatro minutos. El resultado es un café
+            con cuerpo y sabor intenso, ideal para los amantes del café fuerte.
+            <span class="precio">$3</span>
+        </li>
+    </ul>
+    <!-- span sirve para agrupar texto en un elemento en línea -->
+    <!-- method title sirve para dar estilo al título de cada método -->
+
+    ¡Ven a Ookini y descubre tu método de preparación favorito mientras disfrutas de nuestros deliciosos cafés de
+    especialidad!</p>
+
+    <section id="reservas">
+        <h2>Reservas disponibles</h2> 
+        <p3>¡Haz tu reserva hoy y disfruta de una experiencia de café inolvidable en Ookini!</p>
+
+        <p> Haz doble clic en el botón de reserva para asegurar tu lugar y disfrutar de 
+         nuestros deliciosos cafés de especialidad. ¡Te esperamos con los brazos abiertos 
+         para compartir momentos llenos de sabor y aroma en nuestro acogedor espacio dedicado
+          al café!
+        </p>
+        <span id="contador-reservas">50</span>
+        <button id="boton-reservar">Reservar</button>
+    <!-- funcion de reserva -->
+    </section>
+
+    <footer id="contacto">
+
+        <img src="https://static.platzi.com/media/uploads/ookini_barra_69f564f468.png" alt="Barra de
+     ookini, cafe de especialidad" width="250" height="200">
+        <!--al querer poner una imagen se utiliza la etiqueta <img> y el src
+     es donde ponemos la ruta de la imagen y el alt es la descripcion de la imagen -->
+        <!--El comando width y height permiten ajustar el tamaño de la imagen -->
+        <h2>Contacto</h2>
+
+        <p>Si tienes alguna pregunta, comentario o simplemente quieres compartir tu amor por el
+            café de especialidad, no dudes en ponerte en contacto con nosotros.
+            Puedes enviarnos un correo electrónico a <a href="mailto:info@ookini.com">info@ookini.com</a>
+    </footer>
+    <!--El footer es la parte final del sitio web, donde se encuentra la informacion de contacto y 
+  los enlaces a las redes sociales. En este caso, el footer contiene un encabezado y un parrafo
+   con la informacion de contacto. El enlace de correo electronico permite a los usuarios enviar 
+   un correo electronico directamente desde el sitio web.-->
+
+    <script src="script.js"></script>
+<!-- indica que se ha incluido un archivo de JavaScript, estos deben ir al final del archivo -->
+</body>
+<!-- el comando div sirve para agrupar elementos en el documento -->
+</html>

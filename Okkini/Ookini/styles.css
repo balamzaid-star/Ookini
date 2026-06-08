@@ -1,0 +1,86 @@
+body {
+    background-color: #ded2ce;
+    font-family: Iosevka, Caront;
+    color: #26152b;
+    margin: 0;
+    padding: 50px;
+}
+/* Estilos para el cuerpo del documento */
+/* font family es el tipo de letra */
+h1 {
+    font-size: 60px;
+    margin-bottom: 20px;
+    color: #9acf88;
+}
+/* Estilos para los encabezados de nivel 1 */
+/* font size es el tamaño de la fuente */
+header {
+    display: flex;
+    padding: 1.5rem 2rem; 
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 40px;
+    font-size: 25px;
+  
+}
+/* padding son los espacios internos */
+/* Estilos para el encabezado */ 
+/* display es el tipo de visualización */
+nav a {
+    text-decoration: none;
+    color: #26152b;
+    margin-left: 20px;
+    font-size: 18px;
+}
+/* Estilos para los enlaces del menú de navegación */
+/* text-decoration none es para quitar el subrayado de los enlaces */
+/* margin left es para agregar espacio a la izquierda de los enlaces */
+main {
+    max-width: 800px;
+    padding: 3rem 2rem;
+    margin: 0 auto;
+}
+.method-title {
+    font-size: 24px;
+    letter-spacing: 0.05em; 
+    color: #5c737a;
+    text-transform: uppercase;
+    margin-bottom: 0.25rem;
+}
+/* Estilos para los títulos de los métodos de preparación */
+/* text-transform uppercase es para convertir el texto en mayúsculas */
+.precio {
+    font-size: 20px;
+    color: #5c737a;
+    font-weight: bold;
+    margin-left: 10px;
+}
+footer {
+    text-align: center;
+    padding: 3rem 2rem ;
+    background-color: #67546e;
+    color: #ded2ce;
+    margin-top: 40px;
+    
+}
+/* Estilos para el pie de página */
+p {
+    margin: 0;
+    font-size: 25px;
+}
+section#reservas {
+    margin-top: 40px;
+    text-align: center;
+    font-size: 25px;
+    font-size: 30px;
+    padding: 20px;
+    button {
+        margin-top: 20px;
+        padding: 10px 20px;
+        font-size: 18px;
+        background-color: #5c737a;
+        color: #ded2ce;
+        border: none;
+        cursor: pointer;
+    }
+}
